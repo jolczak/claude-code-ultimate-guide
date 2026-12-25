@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_at": "2026-12-24T17:25:52Z",
+  "snapshot_at": "2026-12-25T17:22:02Z",
   "package": {
     "name": "claude-code-ultimate-guide-mcp",
     "npm_version": "1.3.10"
